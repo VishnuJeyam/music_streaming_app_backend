@@ -5,10 +5,5 @@ It is built with Node.js and Express.js and handles all server-side logic, inclu
   * User authentication & authorization 
   * Playlist and song management 
   * Handling API requests from the Angular frontend
-🛠️ Tech Stack
-Node.js
-Express.js
-MongoDB 
-Multer for file uploads
 ## Related Repositories
 - [Frontend (Angular)](https://github.com/VishnuJeyam/music_streaming_app)
